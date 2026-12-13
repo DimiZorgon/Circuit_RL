@@ -1,0 +1,54 @@
+{
+    "activeFile": "C:/Users/noull/OneDrive/Documents/programmation/python/circuit_RL/assets/map/race.tmx",
+    "fileStates": {
+        "192 racetrack Divided.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "C:/Users/noull/OneDrive/Documents/programmation/python/circuit_RL/assets/map/collection.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 0.5,
+            "scaleInEditor": 0.125
+        },
+        "C:/Users/noull/OneDrive/Documents/programmation/python/circuit_RL/assets/map/race.tmx": {
+            "scale": 0.0625,
+            "selectedLayer": 4,
+            "viewCenter": {
+                "x": 704,
+                "y": 760
+            }
+        },
+        "Road_01_Tile_01.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 0.12
+        },
+        "collection.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 0.015625,
+            "scaleInEditor": 0.015625
+        },
+        "collection_tileset.tsx": {
+            "dynamicWrapping": true,
+            "scaleInDock": 0.03125,
+            "scaleInEditor": 0.12
+        },
+        "race.tmx": {
+            "scale": 0.25,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 1600,
+                "y": 2850
+            }
+        },
+        "spritesheet_tiles.tsx": {
+            "scaleInDock": 0.33,
+            "scaleInEditor": 1
+        }
+    },
+    "openFiles": [
+        "C:/Users/noull/OneDrive/Documents/programmation/python/circuit_RL/assets/map/collection.tsx",
+        "C:/Users/noull/OneDrive/Documents/programmation/python/circuit_RL/assets/map/race.tmx"
+    ]
+}
